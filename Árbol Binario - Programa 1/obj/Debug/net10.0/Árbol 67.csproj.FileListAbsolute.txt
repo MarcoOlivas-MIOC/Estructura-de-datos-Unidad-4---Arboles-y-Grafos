@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\bin\Debug\net10.0\Árbol 67.exe
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\bin\Debug\net10.0\Árbol 67.deps.json
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\bin\Debug\net10.0\Árbol 67.runtimeconfig.json
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\bin\Debug\net10.0\Árbol 67.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\bin\Debug\net10.0\Árbol 67.pdb
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\refint\Árbol 67.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.pdb
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\ref\Árbol 67.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol 67\obj\Debug\net10.0\Árbol 67.csproj.Up2Date

@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\bin\Debug\net10.0\Árbol Binario.exe
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\bin\Debug\net10.0\Árbol Binario.deps.json
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\bin\Debug\net10.0\Árbol Binario.runtimeconfig.json
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\bin\Debug\net10.0\Árbol Binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\bin\Debug\net10.0\Árbol Binario.pdb
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\refint\Árbol Binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.pdb
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\Árbol Binario.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\ref\Árbol Binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Árbol Binario - Programa 1\obj\Debug\net10.0\_rbol Bi.6BB20139.Up2Date

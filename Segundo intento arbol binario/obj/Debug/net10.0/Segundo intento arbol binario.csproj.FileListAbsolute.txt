@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\bin\Debug\net10.0\Segundo intento arbol binario.exe
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\bin\Debug\net10.0\Segundo intento arbol binario.deps.json
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\bin\Debug\net10.0\Segundo intento arbol binario.runtimeconfig.json
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\bin\Debug\net10.0\Segundo intento arbol binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\bin\Debug\net10.0\Segundo intento arbol binario.pdb
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\refint\Segundo intento arbol binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.pdb
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo intento arbol binario.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\ref\Segundo intento arbol binario.dll
+C:\Users\DELL\Desktop\Unidad 4 Estructruras de datos\Segundo intento arbol binario\obj\Debug\net10.0\Segundo .CEC1801E.Up2Date
